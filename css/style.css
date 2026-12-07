@@ -1,0 +1,38 @@
+/* style.css */
+body {
+    background-color: #F4F6F6;
+    /* Gris claro de fondo */
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+/* Colores Corporativos */
+.bg-corporativo {
+    background-color: #1A5276 !important;
+}
+
+.text-corporativo {
+    color: #1A5276 !important;
+}
+
+/* Ajuste para el Menú Lateral Fijo */
+header,
+main,
+footer {
+    padding-left: 300px;
+}
+
+/* En móviles, el menú se oculta y el contenido ocupa el 100% */
+@media only screen and (max-width : 992px) {
+
+    header,
+    main,
+    footer {
+        padding-left: 0;
+    }
+}

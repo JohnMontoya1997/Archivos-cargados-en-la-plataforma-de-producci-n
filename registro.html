@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - El Refugio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="bg-corporativo">
+            <div class="nav-wrapper" style="padding: 0 20px;">
+                <a href="#" data-target="slide-out" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+                <a href="#!" class="brand-logo">Registro de Cliente</a>
+            </div>
+        </nav>
+    </header>
+
+    <ul id="slide-out" class="sidenav sidenav-fixed">
+        <li>
+            <div class="user-view">
+                <div class="background bg-corporativo"></div>
+                <a href="#user"><i class="material-icons large white-text">account_circle</i></a>
+                <a href="#name"><span class="white-text name">Admin Operador</span></a>
+            </div>
+        </li>
+        <li><a href="index.html"><i class="material-icons">dashboard</i>Vista General</a></li>
+        <li class="active"><a href="registro.html"><i class="material-icons">person_add</i>Registrar Usuario</a></li>
+        <li><a href="info.html"><i class="material-icons">info</i>Información</a></li>
+        <li>
+            <div class="divider"></div>
+        </li>
+        <li><a href="login.html" class="red-text"><i class="material-icons red-text">exit_to_app</i>Cerrar Sesión</a>
+        </li>
+    </ul>
+
+    <main>
+        <div class="container" style="margin-top: 20px;">
+            <div class="card-panel">
+                <h5 class="text-corporativo">Nuevo Usuario / Mensualidad</h5>
+                <form class="row">
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix">person</i>
+                        <input id="nombres" type="text" class="validate">
+                        <label for="nombres">Nombres</label>
+                    </div>
+                    <div class="input-field col s12 m6">
+                        <input id="apellidos" type="text" class="validate">
+                        <label for="apellidos">Apellidos</label>
+                    </div>
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix">badge</i>
+                        <input id="cedula" type="number" class="validate">
+                        <label for="cedula">Cédula de Ciudadanía</label>
+                    </div>
+                    <div class="input-field col s12 m6">
+                        <i class="material-icons prefix">event</i>
+                        <input id="fecha_nac" type="text" class="datepicker">
+                        <label for="fecha_nac">Fecha de Nacimiento</label>
+                    </div>
+                    <div class="col s12 center-align" style="margin-top: 20px;">
+                        <button class="btn waves-effect waves-light red" type="reset">Cancelar</button>
+                        <button class="btn waves-effect waves-light bg-corporativo" type="submit">Guardar Registro
+                            <i class="material-icons right">save</i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            M.Sidenav.init(document.querySelectorAll('.sidenav'));
+            // Inicializar el calendario de Materialize
+            M.Datepicker.init(document.querySelectorAll('.datepicker'), { format: 'dd-mm-yyyy' });
+        });
+    </script>
+</body>
+
+</html>
